@@ -13,7 +13,7 @@ app.use(express.json());
 const clients = new Map();
 
 // Finnhub WebSocket connection
-const FINNHUB_API_KEY = 'your api key';
+const FINNHUB_API_KEY = 'your api key here';
 let finnhubWs = null;
 const subscribedSymbols = new Set();
 
